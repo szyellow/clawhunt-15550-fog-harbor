@@ -1,0 +1,29 @@
+{
+  "tested_at": "2026-12-24T12:28 Asia/Shanghai",
+  "url": "http://127.0.0.1:4179/",
+  "browser": "Chrome headless via Playwright",
+  "boot": {
+    "engine": "Cocos2d-JS v3.12",
+    "scene": true,
+    "canvas": [
+      1000,
+      722
+    ]
+  },
+  "console_logs": [
+    "Cocos2d-JS v3.12"
+  ],
+  "positive": {
+    "input": "BDEF",
+    "output": "推断成立：18:34 刷卡通过时通道有 20 厘米积水，且没有干燥步行路线。"
+  },
+  "negative": {
+    "input": "AC",
+    "output": "证据链还不完整或含有干扰项：需证明积水深度、本人通行时间、积水持续状态和无干燥旁路。"
+  },
+  "page_errors": [],
+  "screenshots": [
+    "screenshot-positive.png",
+    "screenshot-negative.png"
+  ]
+}

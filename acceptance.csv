@@ -1,0 +1,10 @@
+id,requirement,action,expected,check,evidence
+G01,真实 Cocos 场景,分别打开两个工程,cc.Scene v3.12 且无站外请求,replay.cjs + 目视,evidence/verified/start.png
+G02,取证与撤销,按键与点击交替且重置,状态高亮与选择一致,replay.cjs + 目视,evidence/verified/mouse.png
+G03,必要事实,首案 BDE,缺路线不得通过,replay.cjs,evidence/verified/missing.png
+G04,最小充分,首案 ABDEF 后撤 A,冗余变成立且两案共128个组合一致,logic.cjs + replay.cjs,evidence/verified/results.json
+G05,时间身份与旁路,九个边界对照和变异,正常全过且包含结束点的改坏版退出1,logic.cjs,evidence/verified/mutation.txt
+G06,切案和复盘,首案成功后切案并比较 ABCD 和 ACDE,刷卡不足且本人记录组合能归档,replay.cjs,evidence/verified/east.png
+G07,验收与试玩,执行自动回放并照试玩单计分,自动全过且至少85分无阻断,tests/replay.cjs + PLAYTEST.md,evidence/verified/results.json
+G08,来源与复现,验算早期小样并审查授权清单,小样哈希一致且列明原创和第三方范围,SOURCES.md,evidence/prototype/proof15550.log
+

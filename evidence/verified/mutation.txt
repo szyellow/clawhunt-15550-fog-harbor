@@ -1,0 +1,3 @@
+node tests/logic.cjs --mutant
+exit 1
+AssertionError [ERR_ASSERTION]: {"name":"18:45","rows":[{"kind":"water","title":"西堤水尺","at":1110,"cm":20},{"kind":"cross","title":"通道影像","at":1125,"identified":true},{"kind":"drain","title":"排水检修单","until":1125},{"kind":"path","title":"步行路线勘验","dryRoutes":0}],"expected":"insufficient","actual":"solved"}

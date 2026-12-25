@@ -1,0 +1,1063 @@
+{
+  "summary": {
+    "browser": "159.0.8154.108",
+    "node": "v24.24.0",
+    "engine": "Cocos2d-JS v3.12",
+    "subsets": 128,
+    "permutations": 384,
+    "controls": 9,
+    "mutationExit": 1,
+    "scenes": [
+      "starter",
+      "reference"
+    ],
+    "mouse": true,
+    "rotatedDeck": true,
+    "external": [],
+    "errors": [],
+    "passed": true
+  },
+  "steps": [
+    {
+      "name": "starter",
+      "index": 0,
+      "selected": "AB",
+      "result": {
+        "type": "todo",
+        "reason": "已收到 2 条线索。请在 starter/rules.js 实现证据推理与最小性检查。"
+      },
+      "checks": 1,
+      "cleared": false
+    },
+    {
+      "name": "start",
+      "index": 0,
+      "selected": "",
+      "result": null,
+      "checks": 0,
+      "cleared": false
+    },
+    {
+      "name": "noise",
+      "index": 0,
+      "selected": "AC",
+      "result": {
+        "type": "insufficient",
+        "reason": "还需核实：积水起点与深度、连续积水的终点、可辨认本人的通行时间、排除干燥旁路。"
+      },
+      "checks": 1,
+      "cleared": false
+    },
+    {
+      "name": "missing",
+      "index": 0,
+      "selected": "BDE",
+      "result": {
+        "type": "insufficient",
+        "reason": "还需核实：排除干燥旁路。"
+      },
+      "checks": 1,
+      "cleared": false
+    },
+    {
+      "name": "extra",
+      "index": 0,
+      "selected": "BDEAF",
+      "result": {
+        "type": "redundant",
+        "reason": "证据充分，但去掉「闸门日志」后依然成立。请精简。"
+      },
+      "checks": 2,
+      "cleared": false
+    },
+    {
+      "name": "west",
+      "index": 0,
+      "selected": "BDEF",
+      "result": {
+        "type": "solved",
+        "reason": "18:30 ≤ 18:34 < 18:45。本人步行时全路积水，鞋底必然接触水。"
+      },
+      "checks": 3,
+      "cleared": false
+    },
+    {
+      "name": "badge",
+      "index": 1,
+      "selected": "ABCD",
+      "result": {
+        "type": "insufficient",
+        "reason": "还需核实：可辨认本人的通行时间。"
+      },
+      "checks": 1,
+      "cleared": false
+    },
+    {
+      "name": "east",
+      "index": 1,
+      "selected": "ACDE",
+      "result": {
+        "type": "solved",
+        "reason": "18:24 ≤ 18:39 < 18:40。本人步行时全路积水，鞋底必然接触水。"
+      },
+      "checks": 2,
+      "cleared": true
+    },
+    {
+      "name": "mouse",
+      "index": 0,
+      "selected": "FEDB",
+      "result": {
+        "type": "solved",
+        "reason": "18:30 ≤ 18:34 < 18:45。本人步行时全路积水，鞋底必然接触水。"
+      },
+      "checks": 1,
+      "cleared": false
+    }
+  ],
+  "controls": [
+    {
+      "name": "18:29",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "name": "18:30",
+      "expected": "solved",
+      "actual": "solved"
+    },
+    {
+      "name": "18:44",
+      "expected": "solved",
+      "actual": "solved"
+    },
+    {
+      "name": "18:45",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "name": "anonymous",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "name": "detour",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "name": "dry",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "name": "earlier drain",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "name": "card only",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    }
+  ],
+  "subsets": [
+    {
+      "i": 0,
+      "mask": 0,
+      "input": "",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 1,
+      "input": "A",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 2,
+      "input": "B",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 3,
+      "input": "AB",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 4,
+      "input": "C",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 5,
+      "input": "AC",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 6,
+      "input": "BC",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 7,
+      "input": "ABC",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 8,
+      "input": "D",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 9,
+      "input": "AD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 10,
+      "input": "BD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 11,
+      "input": "ABD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 12,
+      "input": "CD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 13,
+      "input": "ACD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 14,
+      "input": "BCD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 15,
+      "input": "ABCD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 16,
+      "input": "E",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 17,
+      "input": "AE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 18,
+      "input": "BE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 19,
+      "input": "ABE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 20,
+      "input": "CE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 21,
+      "input": "ACE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 22,
+      "input": "BCE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 23,
+      "input": "ABCE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 24,
+      "input": "DE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 25,
+      "input": "ADE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 26,
+      "input": "BDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 27,
+      "input": "ABDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 28,
+      "input": "CDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 29,
+      "input": "ACDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 30,
+      "input": "BCDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 31,
+      "input": "ABCDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 32,
+      "input": "F",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 33,
+      "input": "AF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 34,
+      "input": "BF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 35,
+      "input": "ABF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 36,
+      "input": "CF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 37,
+      "input": "ACF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 38,
+      "input": "BCF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 39,
+      "input": "ABCF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 40,
+      "input": "DF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 41,
+      "input": "ADF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 42,
+      "input": "BDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 43,
+      "input": "ABDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 44,
+      "input": "CDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 45,
+      "input": "ACDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 46,
+      "input": "BCDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 47,
+      "input": "ABCDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 48,
+      "input": "EF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 49,
+      "input": "AEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 50,
+      "input": "BEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 51,
+      "input": "ABEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 52,
+      "input": "CEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 53,
+      "input": "ACEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 54,
+      "input": "BCEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 55,
+      "input": "ABCEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 56,
+      "input": "DEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 57,
+      "input": "ADEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 58,
+      "input": "BDEF",
+      "expected": "solved",
+      "actual": "solved"
+    },
+    {
+      "i": 0,
+      "mask": 59,
+      "input": "ABDEF",
+      "expected": "redundant",
+      "actual": "redundant"
+    },
+    {
+      "i": 0,
+      "mask": 60,
+      "input": "CDEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 61,
+      "input": "ACDEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 0,
+      "mask": 62,
+      "input": "BCDEF",
+      "expected": "redundant",
+      "actual": "redundant"
+    },
+    {
+      "i": 0,
+      "mask": 63,
+      "input": "ABCDEF",
+      "expected": "redundant",
+      "actual": "redundant"
+    },
+    {
+      "i": 1,
+      "mask": 0,
+      "input": "",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 1,
+      "input": "A",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 2,
+      "input": "B",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 3,
+      "input": "AB",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 4,
+      "input": "C",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 5,
+      "input": "AC",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 6,
+      "input": "BC",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 7,
+      "input": "ABC",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 8,
+      "input": "D",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 9,
+      "input": "AD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 10,
+      "input": "BD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 11,
+      "input": "ABD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 12,
+      "input": "CD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 13,
+      "input": "ACD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 14,
+      "input": "BCD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 15,
+      "input": "ABCD",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 16,
+      "input": "E",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 17,
+      "input": "AE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 18,
+      "input": "BE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 19,
+      "input": "ABE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 20,
+      "input": "CE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 21,
+      "input": "ACE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 22,
+      "input": "BCE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 23,
+      "input": "ABCE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 24,
+      "input": "DE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 25,
+      "input": "ADE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 26,
+      "input": "BDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 27,
+      "input": "ABDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 28,
+      "input": "CDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 29,
+      "input": "ACDE",
+      "expected": "solved",
+      "actual": "solved"
+    },
+    {
+      "i": 1,
+      "mask": 30,
+      "input": "BCDE",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 31,
+      "input": "ABCDE",
+      "expected": "redundant",
+      "actual": "redundant"
+    },
+    {
+      "i": 1,
+      "mask": 32,
+      "input": "F",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 33,
+      "input": "AF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 34,
+      "input": "BF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 35,
+      "input": "ABF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 36,
+      "input": "CF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 37,
+      "input": "ACF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 38,
+      "input": "BCF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 39,
+      "input": "ABCF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 40,
+      "input": "DF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 41,
+      "input": "ADF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 42,
+      "input": "BDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 43,
+      "input": "ABDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 44,
+      "input": "CDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 45,
+      "input": "ACDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 46,
+      "input": "BCDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 47,
+      "input": "ABCDF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 48,
+      "input": "EF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 49,
+      "input": "AEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 50,
+      "input": "BEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 51,
+      "input": "ABEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 52,
+      "input": "CEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 53,
+      "input": "ACEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 54,
+      "input": "BCEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 55,
+      "input": "ABCEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 56,
+      "input": "DEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 57,
+      "input": "ADEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 58,
+      "input": "BDEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 59,
+      "input": "ABDEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 60,
+      "input": "CDEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 61,
+      "input": "ACDEF",
+      "expected": "redundant",
+      "actual": "redundant"
+    },
+    {
+      "i": 1,
+      "mask": 62,
+      "input": "BCDEF",
+      "expected": "insufficient",
+      "actual": "insufficient"
+    },
+    {
+      "i": 1,
+      "mask": 63,
+      "input": "ABCDEF",
+      "expected": "redundant",
+      "actual": "redundant"
+    }
+  ]
+}
